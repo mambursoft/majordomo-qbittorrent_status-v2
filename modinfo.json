@@ -1,1 +1,1 @@
-{"name":"qbittorrent_status","version":"1.0.0","title":"qBittorrent Status v2","description":"Состояние локального клиента qBittorrent через WebUI API.","author":"mambursoft","license":"MIT","category":"system"}
+{"name":"qbittorrent_status","version": "1.0.1","title":"qBittorrent Status v2","description":"Состояние локального клиента qBittorrent через WebUI API.","author":"mambursoft","license":"MIT","category":"system"}
